@@ -1,0 +1,26 @@
+# Unity 생성 폴더/파일
+/Library/
+/Temp/
+/Obj/
+/obj/
+/Logs/
+/UserSettings/
+/Build/
+/Builds/
+/[Bb]uild/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.userprefs
+.vs/
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# WebGL 빌드(docs/)는 GitHub Pages 소스이므로 커밋에 포함 (무시하지 않음)
